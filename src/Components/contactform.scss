@@ -1,0 +1,162 @@
+// Variables
+$primary-color: #2563eb; // Tailwind's blue-600
+$primary-hover: #1d4ed8; // Tailwind's blue-700
+$error-color: #ef4444;   // Tailwind's red-500
+$success-bg: #d1fae5;    // Tailwind's green-100
+$success-text: #065f46;  // Tailwind's green-700
+$border-color: #d1d5db;  // Tailwind's gray-300
+$bg-color: #f3f4f6;      // Tailwind's gray-100
+$text-color: #1f2937;    // Tailwind's neutral text color
+
+.test {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  
+  @media (max-width: 1000px) {
+    width: 500px;
+  }
+  @media (max-width: 700px) {
+    width: 300px;
+  }
+  @media (max-width: 500px) {
+    width: 200px;
+  }
+  @media (max-width: 300px) { 
+    width: 150px;
+  }
+}
+
+
+// Container
+.p-6 {
+  padding: 1.5rem;
+  width: 600px;
+  @media (max-width: 500px) {
+    padding: 0px;
+  }
+}
+
+.max-w-lg {
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+ 
+}
+
+// Heading
+.text-2xl {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+// Form styles
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+.block {
+  display: block;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  color: white;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+// Input and textarea
+input,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid $border-color;
+  border-radius: 0.375rem;
+  &:focus {
+    outline: none;
+    border-color: $primary-color;
+    box-shadow: 0 0 0 2px rgba($primary-color, 0.3);
+  }
+}
+
+textarea {
+  min-height: 4rem;
+}
+
+// Error styles
+.border-red-500 {
+  border-color: $error-color;
+}
+
+.text-red-500 {
+  color: $error-color;
+}
+
+.text-sm.mt-1 {
+  margin-top: 0.25rem;
+}
+
+// Button styles
+.form_button{
+  display: flex;
+    align-items: end;
+    justify-content: end;
+    .login-button {
+      width: 140px;
+      height: 45px;
+      border-radius: 10px;
+    }
+}
+
+// Success message
+.p-4 {
+  padding: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.text-green-700 {
+  color: $success-text;
+}
+
+.bg-green-100 {
+  background-color: $success-bg;
+}
+
+.rounded {
+  border-radius: 0.375rem;
+}
+.heading-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .underline {
+    width: 100px;
+    height: 4px;
+    border-radius: 2px;
+    background: #fdc435;
+  }
+}
+.label-form{
+  font-family: Nunito;
+font-weight: 600;
+font-size: 16px;
+
+}

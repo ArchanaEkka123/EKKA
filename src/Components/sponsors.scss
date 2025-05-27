@@ -1,0 +1,122 @@
+.sponsors-main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+         
+    @media (max-width: 700px) {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .sponsors-sec { 
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 60px 20px;
+      gap: 50px;
+       @media (max-width: 700px) {
+        flex-direction: column;
+      }
+      .sponsors-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+       
+               @media (max-width: 800px) {
+          padding-left: 50px;
+
+        }
+        @media (max-width: 700px) {
+          padding-left: 50px;
+
+        }
+        @media (max-width: 400px) {
+          padding-left: 50px;
+
+        }
+        .content-holder {
+          background-image: "url('/images/background.svg')";
+    
+          .data-heading {
+            font-family: Playfair Display;
+            font-weight: 700;
+            font-size: 64px;
+           
+            @media (max-width: 1200px) {
+              font-size: 50px;
+            }
+            @media (max-width: 1000px) {
+              font-size: 40px;
+            }
+            @media (max-width: 900px) {
+              font-size: 30px;
+            }
+          }
+          .data-content {
+            font-family: Nunito;
+            font-weight: 400;
+            font-size: 24px;
+            
+            @media (max-width: 900px) {
+              font-size: 20px;
+            }
+          }
+
+          .button-holder {
+            display: flex;
+            .button {
+              width: 219px;
+              height: 63px;
+              background: #4F9CF9;
+              font-family: Roboto;
+              font-weight: 500;
+              font-size: 18px;
+              gap: 10px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              @media (max-width: 900px) {
+                width: 100px;
+                height: 40px;
+              }
+            }
+           
+          }
+        }
+      }
+
+      .sponsors-right {
+        display: flex;
+        width: 100%;
+        justify-content: space-evenly;  
+        flex-wrap: wrap;
+        @media (max-width: 700px) {
+           gap: 20px;
+          
+        }
+        .company-name-image{
+          @media (max-width: 1200px) {
+           
+            width: 120px;
+          }
+          @media (max-width: 1000px) {
+           
+            width: 100px;
+          }
+         
+        }
+        .apple{
+          @media (max-width: 1200px) {
+           
+            width: 40px;
+          }
+          @media (max-width: 1000px) {
+           
+            width: 30px;
+          }
+        }
+      }
+    }
+  }
