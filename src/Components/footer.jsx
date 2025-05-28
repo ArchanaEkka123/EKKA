@@ -4,9 +4,9 @@ import "./footer.scss";
 
 const Footer = () => {
   return (
-    <footer className="footer bg-blue-900 pt-20 pb-14">
+    <footer className="footer bg-gray-600 pt-20 pb-14">
       <h1 className=" footer-heading text-6xl font-bold text-white">
-        Try Whitepace today{" "}
+        Try DiamondBack today{" "}
       </h1>
       <p className="footer-content">Get started for free.</p>
       <p className="footer-content">Add your whole team as your needs grow. </p>
@@ -48,17 +48,10 @@ const Footer = () => {
         <div className="footer-content">
           <div className=" footer1">
             <div className="footer-2-top-left">
-              <img
-                className="footer-jaddo-image"
-                src="/images/whitepace-Logo.svg"
-                alt="Description of the image"
-                width={37}
-                height={29}
-              />
-              <p className="font-bold text-2xl">whitepace</p>
+             <p className="font-bold text-2xl">DiamondBack</p>
             </div>
             <p className="footer1-content ">
-              whitepace was created for the new ways we live and work. We make a
+              DiamondBack was created for the new ways we live and work. We make a
               better workspace around the world
             </p>
           </div>
@@ -122,7 +115,7 @@ const Footer = () => {
           <p className="footer-2-content">Terms & privacy</p>
           <p className="footer-2-content">Security</p>
           <p className="footer-2-content">Status</p>
-          <p className="footer-2-content text-white">©2021 Whitepace LLC.</p>
+          <p className="footer-2-content text-white">©2021 DiamondBack LLC.</p>
 
           <div className="footer-social-media-main ">
             <div className="footer-social-media">

@@ -1,5 +1,6 @@
 import React from "react";
 import "./plan.scss";
+import planData from "./planData";
 
 const Plan = () => {
   return (
@@ -18,7 +19,7 @@ const Plan = () => {
 
 
 
-        <div  className="plan-card-holder ">
+        {/* <div  className="plan-card-holder ">
         <div className="card-plan bg-white border-b-amber-100">
           <p>Free</p>
           <h1 className="plan-price">$0</h1> 
@@ -346,8 +347,49 @@ const Plan = () => {
             </button>
           </div>
         </div>
+        </div> */}
+      <div className="plan-card-holder">
+  {planData.map((plan, index) => (
+    <div
+      key={index}
+      className={`card-plan ${plan.theme} border-b-amber-100 ${plan.textColor}`}
+    >
+      <p>{plan.name}</p>
+      <h1 className={`plan-price ${plan.name === "Personal" ? "text-amber-200" : ""}`}>
+        {plan.price}
+      </h1>
+      <p>{plan.description}</p>
+
+      {plan.features.map((feature, i) => (
+        <div className="plan-card-content" key={i}>
+          <img
+            className="right-box-image"
+            src={plan.icon}
+            alt="Feature Icon"
+            width={14}
+            height={14}
+          />
+          <p>{feature}</p>
         </div>
-      
+      ))}
+
+      <div className="plan-button-holder m-10">
+        <button className={`plan-button ${plan.buttonBg}`}>
+          Get Started
+          <img
+            className="right-box-image"
+            src="/images/right-arrow.svg"
+            alt="Right Arrow"
+            width={14}
+            height={14}
+          />
+        </button>
+      </div>
+    </div>
+  ))}
+</div>
+
+ 
       </div>
     </div>
   );
