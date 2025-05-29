@@ -65,7 +65,7 @@ const Home = () => {
         <Data />
         <Favorite />
          <Plan />
-        {/* <Clients /> */}
+        <Clients />
       </div>
     </div>
   );
