@@ -1,96 +1,136 @@
-.work-main{
+.work-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 20px;
+  height: auto;
+
+  @media (max-width: 700px) {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .work-sec {
     display: flex;
     flex-direction: column;
-    width: 100%;
-    border-radius: 20px;
-    height: auto;
-  
+    justify-content: space-between;
+    background-color: #757779;
+
     @media (max-width: 700px) {
+      flex-direction: column;
+    }
+
+    .work {
+      display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-    }
-    .work-sec { 
-      display: flex;
-      flex-direction: row;
-      justify-content: space-between;
-      background-color: #043873;
-       @media (max-width: 700px) {
-        flex-direction: column;
-      }
-      .work  {
+      padding: 10px;
+
+      @media (max-width: 800px) {}
+
+      .card-holder-1 {
+        background-image: "url('/images/background.svg')";
+        text-align: center;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        padding: 50px;  
-     @media (max-width: 800px) {
-          
+        gap: 20px;
 
+        .work-heading {
+          font-family: Playfair Display;
+          font-weight: 700;
+          font-size: 64px;
+          color: white;
+
+          @media (max-width: 1200px) {
+            font-size: 50px;
+          }
+
+          @media (max-width: 1000px) {
+            font-size: 40px;
+          }
+
+          @media (max-width: 900px) {
+            font-size: 30px;
+          }
         }
-      
-        .content-holder {
-          background-image: "url('/images/background.svg')";
-    text-align: center;
+
+        .home-content {
+          font-family: Nunito;
+          font-weight: 400;
+          font-size: 24px;
+
+          @media (max-width: 900px) {
+            font-size: 20px;
+          }
+        }
+
+
+      }
+    }
+
+
+  }
+}
+
+.sec_holder {
+  display: flex;
+  flex-direction: column;
+  // gap: 50px;
+  width: 100%;
+  justify-content: space-between;
+
+
+
+  .left-box {
+    width: 100%;
+    padding-left: 40px;
     display: flex;
     flex-direction: column;
-    justify-content:center ;
-    align-items: center;
-    gap: 20px;
-          .home-heading {
-            font-family: Playfair Display;
-            font-weight: 700;
-           font-size: 64px;
-            color: white;
+    justify-content: left;
 
-            @media (max-width: 1200px) {
-              font-size: 50px;
-            }
-            @media (max-width: 1000px) {
-              font-size: 40px;
-            }
-            @media (max-width: 900px) {
-              font-size: 30px;
-            }
-          }
-          .home-content {
-            font-family: Nunito;
-            font-weight: 400;
-            font-size: 24px;
-            
-            @media (max-width: 900px) {
-              font-size: 20px;
-            }
-          }
-          .work-button {
-            width: 219px;
-            height: 63px;
-            background: #4F9CF9;
-            font-family: Roboto;
-            font-weight: 500;
-            font-size: 16px;
-            gap: 10px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            border-radius: 10px;
-           
-            @media (max-width: 1000px) {
-              width: 150px;
-              height: 45px;
-                            
-            }
-            @media (max-width: 600px) {
-              width: 110px;
-              height: 35px;
-              font-size: 12px;
-              
-            }
-          }
-          
-        }
-      }
+    .heading-sub {
+      display: flex;
+      font-family: Playfair Display;
+      font-weight: 700;
+      font-size: 40px;
 
-     
+    }
+
+    .projects-content {
+      display: flex;
+      font-family: Playfair Display;
+      font-weight: 700;
+      font-size: 0px;
+
+
     }
   }
+
+  .card-holder {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card-holder-1 {
+    justify-content: space-around;
+    display: flex;
+  }
+
+  .right-box {
+    display: flex;
+
+    width: 400px;
+    gap: 20px;
+
+    .right-box-image {
+      @media (max-width: 1000px) {
+        width: 400px;
+      }
+    }
+  }
+}

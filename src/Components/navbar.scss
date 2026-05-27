@@ -1,14 +1,14 @@
 nav {
   display: flex;
   padding: 10px 10px;
-  background-color: #FFFFFF;
+  background-color: #5a543e;
   width: 100%;
   height: auto;
-  justify-content: space-between;
-  align-items: center;
+  
   .navbar {
     display: flex;
-      }
+    
+  }
 } 
 
 .nav-heading-logo {
@@ -18,11 +18,14 @@ nav {
   width: auto;
   justify-content: center;
   align-items: center;
-  }
-
+  
+  
+ 
+}
 .nav_heading {
   display: flex;
   float: left;
+
   font-weight: 700;
   font-size: 30px;
   @media (max-width: 1000px) {
@@ -97,14 +100,12 @@ nav ul li Link:hover {
   display: flex;
   gap: 10px;
 
-
   .button-login {
-    width: 154px;
-    height: 40px;
+    width: 126px;
+    height: 50px;
     border-radius: 8px;
-    background-color: rgb(111, 199, 52);
+    background-color: #cac8c1;
     
-   
     
     @media (max-width: 1200px) {
       width: 100px;
@@ -115,9 +116,9 @@ nav ul li Link:hover {
     }
   }
   .button {
-    width: 32px;
-    height: 32px;
-    background: white;
+    width: 200px;
+    height: 50px;
+    background: #7a818d;
     font-family: Roboto;
     font-weight: 500;
     font-size: 16px;
@@ -137,3 +138,5 @@ nav ul li Link:hover {
     }
   }
 }
+
+

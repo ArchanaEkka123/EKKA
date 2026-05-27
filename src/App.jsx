@@ -10,6 +10,8 @@ import Navbar from "./Components/navbar";
 import Services from "./Components/Services";
 import Projects from "./Components/projects";
 import Plan from "./Components/plan";
+import Sponsers from "./Components/sponsors" ;
+import Work from "./Components/work" ;
 const App = () => {
   return (
     <BrowserRouter>
@@ -22,6 +24,9 @@ const App = () => {
         <Route path="/services" element={<Services />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/plan" element={<Plan />} />
+         <Route path="/sponsers" element={<Sponsers />} />
+  <Route path="/work" element={<Work />} />
+
       </Routes>
       <Footer/>
     </BrowserRouter>

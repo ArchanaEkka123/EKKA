@@ -13,13 +13,12 @@ const Favorite = () => {
         >
           <div className="data-left   ">
             <div className="fav-content-holder  ">
-              <h1 className="fav-heading text-white  text-7xl">Heading</h1>
+              <h1 className="fav-heading text-white  text-7xl">Call To Action</h1>
+                  <p className="data-content text-white ">Ready to Upgrade Your Interiors?</p>
               <p className="data-content text-white ">
-                Lörem ipsum suprajyl kropredat seskapet prer. Doskade håvis sol,
-                nöse
+               Get premium curtain and window furnishing solutions designed specially for your space.
               </p>
-              <p className="data-content text-white ">Learn More</p>
-                                  
+                                          
               </div>
           </div>
           
@@ -31,10 +30,10 @@ const Favorite = () => {
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
         <div className="data-right  ">
-  <div className="contact-us  text-white  bg-green-500">
+  <div className="contact-us  text-black  bg-gray-400">
   Contact Us 
   </div>
-  <div className="contact-us  bg-gray-800 text-white  ">
+  <div className="contact-us bg-gray-600 text-black  ">
   Download Capabilities 
   </div>
 </div>

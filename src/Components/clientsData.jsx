@@ -4,30 +4,30 @@ const clientsData = [
     bgColor: "bg-white",
     textColor: "text-black",
     avatar: "/images/Avater1.svg",
-    quoteImg: "/images/Property 1.png",
-    description: "Whitepate is designed as a collaboration tool for businesses that is a full project management solution.",
-    name: "Oberon Shaw, MCH",
-    title: "Head of Talent Acquisition, North America"
+    
+    description: "Excellent quality curtains and professional installation service. The entire process was smooth and hassle-free.",
+    name: "Richa",
+    title: "India"
   },
   {
     id: 2,
     bgColor: "bg-blue-400",
     textColor: "text-white",
     avatar: "/images/Avater2.svg",
-    quoteImg: "/images/Property 1.png",
-    description: "Whitepate is designed as a collaboration tool for businesses that is a full project management solution.",
-    name: "Oberon Shaw, MCH",
-    title: "Head of Talent Acquisition, North America"
+   
+    description: "Beautiful fabric collection and customized designs. Our living room looks completely transformed.",
+    name: "Oberon Shaw",
+    title: " India"
   },
   {
     id: 3,
-    bgColor: "bg-blue-400",
+    bgColor: "bg-blue-800",
     textColor: "text-white",
     avatar: "/images/Avater3.svg",
-    quoteImg: "/images/Property 1.png",
-    description: "Whitepate is designed as a collaboration tool for businesses that is a full project management solution.",
-    name: "Oberon Shaw, MCH",
-    title: "Head of Talent Acquisition, North America"
+  
+    description: "Affordable pricing, timely delivery, and exceptional customer support.",
+    name: "Abhishek",
+    title: " India"
   }
 ];
 export default clientsData;

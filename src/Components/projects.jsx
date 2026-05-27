@@ -6,83 +6,67 @@ import { motion } from "framer-motion";
 
 const Projects = () => {
   return (
-    <div className="projects-main">
-      <div className="heading-box ">
-        <div className="underline bg-blue-600"></div>
-      </div>
+    <div className="projects">
+     
 
       <div className="sec_holder bg-white">
-      <motion.p
-      initial={{ y: 0 }}
-      animate={{ y: -100 }}
-      transition={{ duration: 2, ease: 'easeOut' }}
-      style={{ position: 'absolute' }}
-    >
-      <div className=" left-box ">
-          <p className="heading-sub">Project Management</p>
-          <p className="projects-content">
-          Benefits
-          </p>
+      
+      <div className="left">
+          <p className="heading">Curtains</p>
+          <p className="sub-heading">
+          Designs
+          </p>  
           
         </div>
-    </motion.p>
+   
 
     <motion.div
-            className="card-holder"
+            className="card"
             initial={{ x: +1000, opacity: 0 }}
             whileInView={{ x: 0, opacity: 1 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
         <div className="right-box">
-          <p className="projects-content">
-          01
-          </p>
+         
           <div className="underline bg-gray-500"></div>
           <img
             className="right-box-image  "
-            src="/images/Frame 1.png"
+            src="/images/artbovich01.jpg"
             alt="Description of the image"
             width={400}
             height={279}
           />
           <p className="projects-content">
-          Candice is an American former professional basketball
-           player. Wiggins played college basketball at Stanford
-            University, where she graduated as the all-time 
-            leading scorer in Stanford.
+          Custom-made curtains, blinds, and window furnishings designed to bring style, comfort, and functionality to every home and commercial space.
           </p>
         </div>
         <div className="right-box">
-        <p className="projects-content">
-          02
-          </p>
+       
           <div className="underline bg-gray-500"></div>
           <img
             className="right-box-image  "
-            src="/images/Frame 2.png"
+            src="/images/artbovich02.jpg"
             alt="Description of the image"
             width={400}
             height={279}
           />
           <p className="projects-content">
-          Candice is an American former professional basketball player. Wiggins played college basketball at Stanford University, where she graduated as the all-time leading scorer in Stanford.
+          Custom-made curtains, blinds, and window furnishings designed to bring style, comfort, and functionality to every home and commercial space.
           </p>
         </div>
         <div className="right-box">
-        <p className="projects-content">
-          03
-          </p>
+       
           <div className="underline bg-gray-500"></div>
           <img
             className="right-box-image 
              "
-            src="/images/Frame 3.png"
+            src="/images/artbovich03.jpg"
             alt="Description of the image"
             width={400}
             height={279}
           />
           <p className="projects-content">
-          Candice is an American former professional basketball player. Wiggins played college basketball at Stanford University, where she graduated as the all-time leading scorer in Stanford.
+          Custom-made curtains, blinds, and window furnishings designed to bring style, comfort, and functionality to every home and commercial space.
           </p>
         </div>
         </motion.div>
@@ -91,7 +75,7 @@ const Projects = () => {
       
 
       
-    </div>
+    </div>  
   );
 };
 

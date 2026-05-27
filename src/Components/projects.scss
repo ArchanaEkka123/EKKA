@@ -1,4 +1,4 @@
-.projects-main {
+.projects {
   display: flex;
   width: 100%;
   flex-direction: column;
@@ -6,88 +6,74 @@
   justify-content: center;
   align-items: center;
   gap: 50px;
+
   @media (max-width: 800px) {
     gap: 40px;
   }
-  .heading-box {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
 
-    .underline {
-      width: 100px;
-      height: 4px;
-      border-radius: 2px;
-      margin-top: 50px;
-    }
+  .underline {
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    margin-top: 50px;
   }
 }
+
 
 .sec_holder {
   display: flex;
   flex-direction: column;
-  gap: 50px;
+  // gap: 50px;
   width: 100%;
   justify-content: space-between;
-  padding-top: 100px;
-  @media (max-width: 600px) {
-    flex-direction: column;
-  }
-  img{
-    height: 279px;
-  }
-  .left-box {
+
+
+
+  .left {
     width: 100%;
-    padding-left: 20px;
+    padding-left: 40px;
     display: flex;
     flex-direction: column;
     justify-content: left;
-     
-    .heading-sub {
+
+    .heading {
       display: flex;
       font-family: Playfair Display;
       font-weight: 700;
       font-size: 40px;
-      flex-wrap: wrap;
-      @media (max-width: 1000px) {
-        font-size: 30px;
-      }
-      @media (max-width: 600px) {
-        font-size: 20px;
-      }
+      align-items: start;
     }
-    .projects-content {
+
+    .sub-heading {
       display: flex;
       font-family: Nunito;
       font-weight: 400;
       font-size: 18px;
 
-      flex-wrap: wrap;
-      @media (max-width: 600px) {
-        font-size: 12px;
-      }
-      @media (max-width: 400px) {
-        width: 280px;
-      }
+
     }
   }
-  .card-holder {
+
+  .card {
     display: flex;
     width: 100%;
     justify-content: space-around;
-    
-  }
-
-  .right-box {
-    display: flex;
-    flex-direction: column;
-    width: 400px;
+    padding-bottom: 50px;
     gap: 20px;
-    .right-box-image {
-      @media (max-width: 1000px) {
-        width: 400px;
+
+    .right-box {
+      display: flex;
+      flex-direction: column;
+      width: 400px;
+      gap: 20px;
+
+      .right-box-image {
+        @media (max-width: 1000px) {
+          width: 400px;
+        }
       }
     }
   }
+
+
 }

@@ -1,43 +1,93 @@
 import React from "react";
 import "./about.scss";
+import { motion } from "framer-motion";
 
 import Services from "./Services";
+
+
 const About = () => {
   return (
     <div className="about-main ">
-   
-          <div className="sec_con m-20">
-            <div className="right_sec">
-              <div>
-                
-                <p className="name   ">
-                Solutions
-                </p>
-                <p className="content">
-                Nisl arcu, scelerisque neque ut. Tincidunt amet, 
-                tempor duis tortor neque auctor dis ipsum. 
-                Pretium cras amet odio amet eleifend id sed cras sed. 
-                Aliquet risus posuere aliquet imperdiet sit.
-                </p>
-                <div className="button-holder gap-12 w-80 mt-20 ">
-                <button className="button">Search</button>
-               
-              </div>
-              </div>
-             
-            </div>
-            <div className="left_sec">
-              <img
-                className=""
-                src="/images/about-image.svg"
-                alt="Description of the image"
-              />
-            </div>
-          
+      <div className="sec_con m-20">
+        <motion.div
+          className="right_sec"
+          initial={{ x: 800, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+        >
+          <h1 className="name">About Us</h1>
+          <p className="sub-content " >
+            Your Trusted Curtain & Window Furnishing Experts
+          </p>
+          <p className="content">
+            At Curtain Ekka, we specialise in premium-quality curtains, blinds, shutters, and customised window furnishing solutions for homes, offices, hotels, and commercial spaces. Our mission is to combine elegance, comfort, and functionality to create interiors that truly reflect your style.
+
+            With a focus on craftsmanship, modern designs, and customer satisfaction, we provide tailored solutions that perfectly match your space, preferences, and budget.
+
+            Whether you want luxurious curtains for your living room, blackout solutions for your bedroom, or stylish blinds for your office, Curtain Ekka delivers products that enhance every environment.
+
+            Inspired by modern curtain and furnishing industry standards.
+          </p>
+        </motion.div>
+        <motion.div
+          className="right_sec"
+          initial={{ x: -800, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+        >
+          <h1 className="name">Why Choose Us</h1>
+          <p className="sub-content " >
+            The Perfect Blend of Style and Quality
+          </p>
+          <div className="">
+            <p className="sub-content">
+              Premium Fabrics
+            </p>
+            <p className="content">
+              Carefully selected materials that offer durability, elegance, and comfort.
+            </p>
           </div>
-         
-          <Services/>
+          <div className="">
+            <p className="sub-content">
+              Professional Installation
+            </p>
+            <p className="content">
+              Experienced technicians ensure smooth and hassle-free installation.
+            </p>
+          </div>
+          <div className="">
+            <p className="sub-content">
+              Custom Solutions
+            </p>
+            <p className="content">
+              Tailor-made designs to suit your space, style, and budget.
+            </p>
+          </div>
+          <div className="">
+            <p className="sub-content">
+              Expert Consultation
+            </p>
+            <p className="content">
+              Professional guidance to help you choose the perfect fabric and design.
+            </p>
+          </div>
+          <div className="">
+            <p className="sub-content">
+              Affordable Pricing
+            </p>
+            <p className="content">
+              Premium quality products at competitive prices.
+            </p>
+          </div>
+        </motion.div>
+        <div>
+
+
+        </div>
+      </div>
     </div>
+
+
 
   );
 };
